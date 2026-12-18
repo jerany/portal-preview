@@ -1,0 +1,1 @@
+import{bB as a,bC as e,ag as o,al as r,k as t}from"./index-DcvWqPW8.js";const s={prefix:Math.floor(1e4*Math.random()),current:0},n=Symbol("elIdInjection"),m=()=>r()?o(n,s):s,f=o=>{const r=m(),s=a();return e(()=>t(o)||`${s.value}-id-${r.prefix}-${r.current++}`)},l=Symbol("formContextKey"),b=Symbol("formItemContextKey");export{b as a,m as b,l as f,f as u};

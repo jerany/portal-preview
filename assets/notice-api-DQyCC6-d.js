@@ -1,0 +1,1 @@
+import{Y as a}from"./index-DcvWqPW8.js";const e="/csp/corp/noticeManage",t={pageQuery:t=>a.post({url:`${e}/page`,params:t}),detail:t=>a.post({url:`${e}/detail`,params:t}),save:t=>a.post({url:`${e}/save`,data:t}),update:t=>a.post({url:`${e}/update`,data:t}),delete:t=>a.post({url:`${e}/delete/${t}`})};export{t as n};

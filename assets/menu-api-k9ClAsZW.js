@@ -1,0 +1,1 @@
+import{Y as e}from"./index-DcvWqPW8.js";const s="/csp/system/menu",t={fetchMenus:t=>e.post({url:`${s}/fetchMenus`,params:t}),save:t=>e.post({url:`${s}/save`,data:t}),update:t=>e.post({url:`${s}/update`,data:t}),delete:t=>e.post({url:`${s}/delete/${t}`})};export{t as m};

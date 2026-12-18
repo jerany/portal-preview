@@ -1,0 +1,1 @@
+import{Y as a,aX as r}from"./index-DcvWqPW8.js";const e=`${r}/base/participant`,t={agentQuery:r=>a.get({url:`${e}/agent/fuzzyQuery`,params:r}),vipCustomerQuery:r=>a.get({url:`${e}/vip/fuzzyQuery`,params:r})};export{t as b};

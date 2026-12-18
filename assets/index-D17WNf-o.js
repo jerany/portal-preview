@@ -1,0 +1,1 @@
+import{L as s,ax as e,_ as t,d as a,R as o,h as l,p as d,a3 as p,T as r}from"./index-DcvWqPW8.js";const i=s({to:{type:e([String,Object]),required:!0},disabled:Boolean});const n=r(t(a({__name:"teleport",props:i,setup:s=>(s,e)=>s.disabled?o(s.$slots,"default",{key:0}):(d(),l(p,{key:1,to:s.to},[o(s.$slots,"default")],8,["to"]))}),[["__file","teleport.vue"]]));export{n as E,i as t};

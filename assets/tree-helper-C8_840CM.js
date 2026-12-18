@@ -1,0 +1,1 @@
+const n={id:"id",pid:"pid",children:"children"};function i(i,o={}){const t=(i=>Object.assign({},n,i))(o),c=new Map,s=[],{id:d,pid:e,children:r}=t;for(const n of i)n[r]=n[r]||[],c.set(n[d],n);for(const n of i){const i=c.get(n[e]);(i?i[r]:s).push(n)}return s}export{i as l};

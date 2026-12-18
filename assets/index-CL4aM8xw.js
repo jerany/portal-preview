@@ -1,0 +1,1 @@
+import{d as t,u as s,e as a,p as e,t as n,k as i}from"./index-DcvWqPW8.js";const o=t({__name:"index",setup(t){const{t:o}=s();return(t,s)=>(e(),a("div",null,n(i(o)("booking.flight.title")),1))}});export{o as default};
